@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gerald Lazaga Basco | Web Resume</title>
+    <meta
+      name="description"
+      content="Modern mobile-friendly web resume with projects, certificates, and contact links."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Optional nice font (safe to remove if you want fully offline) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Top progress / reading line (subtle) -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="#top" aria-label="Go to top">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-text">Resume</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+            <span class="nav-toggle-lines" aria-hidden="true"></span>
+            <span class="sr-only">Open menu</span>
+          </button>
+
+          <div class="nav-links" id="navLinks">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#certificates" class="nav-link">Certificates</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </div>
+        </nav>
+
+        <div class="topbar-actions">
+          <button class="btn btn-ghost" id="themeToggle" type="button" aria-label="Toggle theme">
+            <span class="theme-icon" aria-hidden="true">◐</span>
+            <span class="hide-sm">Theme</span>
+          </button>
+
+          <a class="btn btn-primary hide-sm" href="#contact">Hire Me</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-left">
+            <div class="pill">
+              <span class="pill-dot" aria-hidden="true"></span>
+              Available for freelance / IT work
+            </div>
+
+            <h1 class="hero-title">
+              Hi, I’m <span class="accent">Gerald Lazaga Basco</span>.
+              <br />
+              I build clean, fast websites and apps.
+            </h1>
+
+            <p class="hero-subtitle">
+              I build modern, responsive websites and cross-platform
+               mobile apps using HTML, CSS, JavaScript, Flutter (Dart),
+                and Python. I focus on clean UI, performance, and practical
+                 solutions for businesses and startups. Currently open to
+                  freelance projects and IT or software development roles.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a class="btn btn-soft" href="#certificates">See Certificates</a>
+              <a class="btn btn-ghost" href="#contact">Contact</a>
+            </div>
+
+            <div class="quick-info">
+              <div class="quick-card">
+                <div class="quick-label">Location</div>
+                <div class="quick-value">Philippines</div>
+              </div>
+              <div class="quick-card">
+                <div class="quick-label">Role</div>
+                <div class="quick-value">Freelance Web Dev / SoftWare Dev</div>
+              </div>
+              <div class="quick-card">
+                <div class="quick-label">Email</div>
+                <div class="quick-value">geraldbasco123004@gmail.com</div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-right">
+            <div class="profile-card">
+              <div class="profile-top">
+                <img
+                  class="avatar"
+                  src="assets/profile.jpg"
+                  alt="Profile photo"
+                  loading="lazy"
+                  onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22480%22 height=%22480%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e5e7eb%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%236b7280%22 font-family=%22Arial%22 font-size=%2220%22>Upload profile.jpg</text></svg>';"
+                />
+                <div class="profile-meta">
+                  <div class="name">Gerald Lazaga Basco</div>
+                  <div class="title">Web Developer • Software Developer • IT</div>
+
+                  <div class="profile-badges" aria-label="Highlights">
+                    <span class="badge">HTML/CSS/JS</span>
+                    <span class="badge">Flutter/Dart</span>
+                    <span class="badge">Python</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="profile-actions">
+                <a class="btn btn-soft" href="#contact">Get in touch</a>
+                <button class="btn btn-ghost" id="downloadBtn" type="button">
+                  Download PDF
+                </button>
+              </div>
+
+              <div class="profile-links" aria-label="Social links">
+                <a class="icon-link" href="https://github.com/yourusername" target="_blank" rel="noreferrer">
+                  <span aria-hidden="true">🐙</span> GitHub
+                </a>
+                <a class="icon-link" href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer">
+                  <span aria-hidden="true">💼</span> LinkedIn
+                </a>
+                <a class="icon-link" href="https://your-portfolio.com" target="_blank" rel="noreferrer">
+                  <span aria-hidden="true">🌐</span> Portfolio
+                </a>
+              </div>
+            </div>
+
+            <div class="stats-grid" aria-label="Quick stats">
+              <div class="stat">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Projects built</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">3+</div>
+                <div class="stat-label">Tech stacks</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Mobile-ready</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head">
+            <h2>About</h2>
+          </div>
+
+          <div class="card">
+            <div class="card-body prose">
+              <p>
+                I’m a developer focused on building modern, responsive websites and apps.
+                I enjoy solving real-world problems and turning ideas into clean UI and reliable features.
+              </p>
+              <p>
+                I work with HTML/CSS/JavaScript, Flutter/Dart, and Python. I can build landing pages,
+                portfolios, e-commerce front-ends, and small business sites—optimized for performance and mobile.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-head">
+            <h2>Skills</h2>
+          </div>
+
+          <div class="grid-3">
+            <div class="card">
+              <div class="card-body">
+                <h3 class="card-title">Frontend</h3>
+                <ul class="list">
+                  <li>HTML5, CSS3 (Responsive Layout)</li>
+                  <li>JavaScript (Vanilla)</li>
+                  <li>UI/UX Layout, Accessibility basics</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-body">
+                <h3 class="card-title">Mobile</h3>
+                <ul class="list">
+                  <li>Flutter (Material 3)</li>
+                  <li>Dart</li>
+                  <li>Offline-first apps, local storage</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-body">
+                <h3 class="card-title">Backend / Tools</h3>
+                <ul class="list">
+                  <li>Python</li>
+                  <li>Firebase Hosting (Deploy)</li>
+                  <li>Git / GitHub</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tag-cloud" aria-label="Skill tags">
+            <span class="tag">Responsive Design</span>
+            <span class="tag">Performance</span>
+            <span class="tag">Clean UI</span>
+            <span class="tag">SEO Basics</span>
+            <span class="tag">Offline Apps</span>
+            <span class="tag">Local Notifications</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head row">
+            <div>
+              <h2>Projects</h2>
+            </div>
+
+            <div class="filters" aria-label="Project filters">
+              <button class="chip is-active" data-filter="all" type="button">All</button>
+              <button class="chip" data-filter="web" type="button">Web</button>
+              <button class="chip" data-filter="app" type="button">App</button>
+              <button class="chip" data-filter="python" type="button">Python</button>
+            </div>
+          </div>
+
+          <div class="grid-3" id="projectGrid">
+            <!-- Project Card 1 -->
+            <article class="card project" data-type="web">
+              <div class="thumb" role="img" aria-label="Project preview image">
+                <img
+                  src="assets/project-1.png"
+                  alt="Project screenshot"
+                  loading="lazy"
+                  onerror="this.remove();"
+                />
+              </div>
+              <div class="card-body">
+                <div class="card-kicker">Web</div>
+                <h3 class="card-title">Pro Project Store</h3>
+                <p class="muted">
+                  Digital product store website with modern layout, responsive UI, and clean structure.
+                </p>
+                <ul class="meta">
+                  <li><span class="dot"></span> HTML/CSS/JS</li>
+                  <li><span class="dot"></span> Firebase Hosting</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn btn-soft" href="https://pro-projects-store.web.app/" target="_blank" rel="noreferrer">Live</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 2 -->
+            <article class="card project" data-type="app">
+              <div class="thumb" role="img" aria-label="Project preview image">
+                <img
+                  src="assets/project-2.jpg"
+                  alt="Project screenshot"
+                  loading="lazy"
+                  onerror="this.remove();"
+                />
+              </div>
+              <div class="card-body">
+                <div class="card-kicker">App</div>
+                <h3 class="card-title">Offline Planner App</h3>
+                <p class="muted">
+                  Offline-first planner with tasks/events, local storage, and reminders.
+                </p>
+                <ul class="meta">
+                  <li><span class="dot"></span> Flutter/Dart</li>
+                  <li><span class="dot"></span> Local Notifications</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn btn-ghost" href="#" target="_blank" rel="noreferrer">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 3 -->
+            <article class="card project" data-type="python">
+              <div class="thumb" role="img" aria-label="Project preview image">
+                <img
+                  src="assets/project-3.png"
+                  alt="Project screenshot"
+                  loading="lazy"
+                  onerror="this.remove();"
+                />
+              </div>
+              <div class="card-body">
+                <div class="card-kicker">Python</div>
+                <h3 class="card-title">Inventory Manager</h3>
+                <p class="muted">
+                  Desktop inventory tool with CRUD operations and basic reporting.
+                </p>
+                <ul class="meta">
+                  <li><span class="dot"></span> Python</li>
+                  <li><span class="dot"></span> Tkinter</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn btn-ghost" href="https://github.com/geraldbasco30/STORE-INVENTORY" target="_blank" rel="noreferrer">Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATES -->
+      <section class="section" id="certificates">
+        <div class="container">
+          <div class="section-head">
+            <h2>Certificates</h2>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <div class="thumb cert-thumb" role="img" aria-label="Certificate image">
+                <img
+                  src="assets/cert-1.png"
+                  alt="Certificate image"
+                  loading="lazy"
+                  onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22900%22 height=%22600%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e5e7eb%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%236b7280%22 font-family=%22Arial%22 font-size=%2220%22>Upload cert-1.jpg</text></svg>';"
+                />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Python Certificate</h3>
+                <p class="muted"> FreeCodeCamp • 2025</p>
+                <div class="card-actions">
+                  <a class="btn btn-soft" href="https://www.freecodecamp.org/certification/geraldlazagabasco/python-v9" target="_blank" rel="noreferrer">Verify</a>
+                  <button class="btn btn-ghost open-modal" data-img="assets/cert-1.png" type="button">
+                    View
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb cert-thumb" role="img" aria-label="Certificate image">
+                <img
+                  src="assets/cert-2.png"
+                  alt="Certificate image"
+                  loading="lazy"
+                  onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22900%22 height=%22600%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e5e7eb%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%236b7280%22 font-family=%22Arial%22 font-size=%2220%22>Upload cert-2.jpg</text></svg>';"
+                />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Responsive Wed Design Certificate</h3>
+                <p class="muted">FreeCodeCamp • 2025</p>
+                <div class="card-actions">
+                  <a class="btn btn-soft" href="https://www.freecodecamp.org/certification/geraldlazagabasco/responsive-web-design-v9" target="_blank" rel="noreferrer">Verify</a>
+                  <button class="btn btn-ghost open-modal" data-img="assets/cert-2.png" type="button">
+                    View
+                  </button>
+                </div>
+              </div>
+            </article>
+
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <h2>Contact</h2>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-body">
+                <h3 class="card-title">Message me</h3>
+                <form class="form" id="contactForm">
+                  <label class="field">
+                    <span>Name</span>
+                    <input type="text" name="name" placeholder="Your name" required />
+                  </label>
+
+                  <label class="field">
+                    <span>Email</span>
+                    <input type="email" name="email" placeholder="you@email.com" required />
+                  </label>
+
+                  <label class="field">
+                    <span>Message</span>
+                    <textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+                  </label>
+
+                  <button class="btn btn-primary" type="submit">Send</button>
+                  <p class="form-note muted" id="formNote" aria-live="polite"></p>
+                </form>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-body">
+                <h3 class="card-title">Links</h3>
+
+                <div class="link-list" role="list">
+                  <a class="link-item" role="listitem" href="geraldbasco123004@gmail.com">
+                    <span class="li-ico" aria-hidden="true">✉️</span>
+                    <span>
+                      <span class="li-title">Email</span>
+                      <span class="li-sub">geraldbasco123004@gmail.com</span>
+                    </span>
+                  </a>
+
+                  <a class="link-item" role="listitem" href="https://github.com/geraldbasco30" target="_blank" rel="noreferrer">
+                    <span class="li-ico" aria-hidden="true">🐙</span>
+                    <span>
+                      <span class="li-title">GitHub</span>
+                      <span class="li-sub">@geraldbasco30</span>
+                    </span>
+                  </a>
+
+                  <a class="link-item" role="listitem" href="https://www.linkedin.com/in/gerald-lazaga-basco-b5268b3aa/" target="_blank" rel="noreferrer">
+                    <span class="li-ico" aria-hidden="true">💼</span>
+                    <span>
+                      <span class="li-title">LinkedIn</span>
+                      <span class="li-sub">linkedin.com/in/geraldlazagabasco</span>
+                    </span>
+                  </a>
+
+                  <a class="link-item" role="listitem" href="https://your-portfolio.com" target="_blank" rel="noreferrer">
+                    <span class="li-ico" aria-hidden="true">🌐</span>
+                    <span>
+                      <span class="li-title">Website</span>
+                      <span class="li-sub">your-portfolio.com</span>
+                    </span>
+                  </a>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="small-grid">
+                  <div class="small-card">
+                    <div class="small-label">Open to</div>
+                    <div class="small-value">Freelance • IT • Web Dev</div>
+                  </div>
+                  <div class="small-card">
+                    <div class="small-label">Response time</div>
+                    <div class="small-value">Within 24 hours</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="muted">© <span id="year"></span> Gerald Lazaga Basco. All rights reserved.</div>
+        <a class="muted" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <!-- CERT MODAL -->
+    <div class="modal" id="imgModal" aria-hidden="true" role="dialog" aria-label="Image preview">
+      <div class="modal-backdrop" data-close="true"></div>
+      <div class="modal-panel" role="document">
+        <button class="modal-close" type="button" aria-label="Close" data-close="true">✕</button>
+        <img id="modalImg" alt="Preview" />
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
